@@ -98,16 +98,4 @@ Contributions, issues, and feature requests are welcome!
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 🙏 Acknowledgments
-- Dataset source: [Add source if applicable]
-- Inspiration: [Add any inspirations]
-- References: [Add any references]
-
-## 📧 Contact
-Your Name - your.email@example.com
-
-Project Link: [https://github.com/HarshadKaushaal/FaceMask-Detection-using-Deep-Learning](https://github.com/HarshadKaushal/FaceMask-Detection-using-Deep-Learning)
-
----
-
 ⭐️ If you found this project helpful, please give it a star!
